@@ -1,9 +1,9 @@
 <?php
 class luasLingkaran {
-    public const phi = 3.14;
-    public int $jari; 
+    private const phi = 3.14;
+    protected int $jari; 
 
-    public function __construct(int $isijari = 8) {
+    public function __construct(int $isijari = 10) {
         $this->jari = $isijari;
     }
 
