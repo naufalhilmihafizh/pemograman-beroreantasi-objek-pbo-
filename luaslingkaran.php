@@ -1,4 +1,5 @@
 <?php
+namespace App\Math;
 class luasLingkaran {
     private const phi = 3.14;
     protected int $jari; 
@@ -18,12 +19,7 @@ class luasLingkaran {
 
     public function __destruct (){
         echo "program selesai";
-    }
+    }
 
 
 }
-
-$lingkaran1 = new luasLingkaran();
-
-$lingkaran1->tampil("roda");
-luasLingkaran::testing();
