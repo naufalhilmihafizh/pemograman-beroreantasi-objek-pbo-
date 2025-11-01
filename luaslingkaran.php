@@ -15,7 +15,7 @@ class luasLingkaran {
 }
 
 $lingkaran1 = new luasLingkaran();
-$lingkaran1->jari = 7;
+$lingkaran1->jari = 50;
 
 $lingkaran1->tampil("roda depan");
 luasLingkaran::testing();
