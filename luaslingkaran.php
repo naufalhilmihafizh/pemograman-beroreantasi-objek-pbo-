@@ -1,11 +1,21 @@
-?php
+<?php
 class luasLingkaran {
     public const phi = 3.14;
     public int $jari; 
+
+    public function tampil($nama){
+        $rumus = luasLingkaran::phi * ($this-> jari * $this->jari);
+        echo "Lingkaran {$nama} ini hasilnya adalah: {$rumus}";
+    }
+    public static function testing() {
+        echo "<br/>";
+        echo "ini string static"; 
+    }
+
 }
 
-$lingkaran = new luasLingkaran (); 
-$lingkaran -> jari = 12; 
+$lingkaran1 = new luasLingkaran();
+$lingkaran1->jari = 7;
 
-$rumus = luasLingkaran :: phi * ($lingkaran-> jari * $lingkaran-> jari); 
-echo "Hasilnya adalah " .$rumus;
+$lingkaran1->tampil("roda depan");
+luasLingkaran::testing();
